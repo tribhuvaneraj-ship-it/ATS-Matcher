@@ -2,3 +2,5 @@ __pycache__/
 .env
 nltk_data/
 *.pdf
+node_modules/
+history.db
