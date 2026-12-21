@@ -120,4 +120,5 @@ def report(i):
     SimpleDocTemplate(buf).build(story); buf.seek(0)
     return send_file(buf, mimetype="application/pdf", as_attachment=True, download_name=f"ats-report-{i}.pdf")
 
-if __name__ == "__main__": app.run(port=5000)
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
