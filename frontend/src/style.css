@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;background:#101733;color:#e8edff;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:20px}header{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:440px}
+.orb{height:420px;order:2;min-width:0}h1{font:600 2.6rem/1.15 Georgia,serif}h2{font-size:1.05rem;margin-top:0}
+label{display:block;margin:12px 0}input{display:block;width:100%;margin-top:4px;padding:10px;border:1px dashed #5b6699;border-radius:8px}
+button,a{display:inline-block;background:#7dd3fc;color:#101733;border:0;border-radius:8px;padding:10px 16px;margin:4px 8px 4px 0;font:600 14px system-ui;cursor:pointer;text-decoration:none}
+button:disabled{opacity:.5}section{background:#19224a;border-radius:14px;padding:20px;margin-bottom:16px;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.wide{grid-column:1/-1}.center{text-align:center}
+@property --p{syntax:'<number>';inherits:false;initial-value:0}
+.ring{--p:var(--v);width:170px;height:170px;margin:auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#19224a 62%,#0000 63%),conic-gradient(#5eead4 calc(var(--p)*1%),#303b6b 0);animation:fill 1.2s ease-out}
+@keyframes fill{from{--p:0}}.ring strong{font:600 3rem Georgia,serif}
+.bar{display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin:8px 0;text-align:left;overflow-wrap:anywhere}.bar i{grid-column:1/-1;height:8px;background:#303b6b;border-radius:4px;overflow:hidden}
+.bar em{display:block;height:100%;background:#7dd3fc;animation:grow .9s ease-out}@keyframes grow{from{width:0}}
+.row{display:block;width:100%;background:none;color:inherit;font-weight:400}
+.chip{display:inline-block;margin:3px;padding:3px 10px;border-radius:20px;background:#134e4a}.chip.bad{background:#7f1d3a}
+pre{white-space:pre-wrap;background:#101733;padding:14px;border-radius:8px}[role=alert]{color:#fda4af}
+@media(max-width:700px){header,.grid{grid-template-columns:1fr}.orb{order:0;height:260px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
